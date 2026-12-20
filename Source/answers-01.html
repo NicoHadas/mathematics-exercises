@@ -1,0 +1,47 @@
+<h1>Answers 01 · Basics review</h1>
+
+<h2>Part A · Calculus</h2>
+
+<div class="q"><div class="head">Q1</div>
+<ul>
+<li>(a) Product rule: $f'(x) = 2x\,e^{-3x} + x^2(-3)e^{-3x} = x\,e^{-3x}(2 - 3x)$.</li>
+<li>(b) Chain rule, outer $\ln u$, inner $u = 1 + x^2$: $f'(x) = \dfrac{2x}{1 + x^2}$.</li>
+<li>(c) Quotient rule: $f'(x) = \dfrac{1\cdot(1 + x^2) - x\cdot 2x}{(1 + x^2)^2} = \dfrac{1 - x^2}{(1 + x^2)^2}$.</li>
+</ul></div>
+
+<div class="q"><div class="head">Q2</div>
+$f'(x) = 3x^2 - 6x = 3x(x - 2)$, zero at $x = 0$ and $x = 2$. $f''(x) = 6x - 6$.
+<ul>
+<li>$x = 0$: $f'' = -6 < 0$, <b>local maximum</b>, $f(0) = 2$.</li>
+<li>$x = 2$: $f'' = 6 > 0$, <b>local minimum</b>, $f(2) = 8 - 12 + 2 = -2$.</li>
+</ul></div>
+
+<div class="q"><div class="head">Q3</div>
+<ul>
+<li>(a) Antiderivative $x^3 + x$, so $(8 + 2) - 0 = \mathbf{10}$.</li>
+<li>(b) $\left[-\tfrac{1}{k}e^{-kx}\right]_0^\infty = 0 - \left(-\tfrac{1}{k}\right) = \mathbf{\tfrac{1}{k}}$. (The mean of an exponential distribution with rate $k$ comes from this kind of integral.)</li>
+</ul></div>
+
+<h2>Part B · Linear algebra</h2>
+
+<div class="q"><div class="head">Q4</div>
+$$AB = \begin{pmatrix} 4 & -2 \\ 6 & 0 \end{pmatrix}, \qquad BA = \begin{pmatrix} 2 & -2 \\ 4 & 2 \end{pmatrix}.$$
+Not equal: matrix multiplication is not commutative. Entry $(i,j)$ is row $i$ of the left matrix dotted with column $j$ of the right.</div>
+
+<div class="q"><div class="head">Q5</div>
+<ul>
+<li>(a) $\det A = 2\cdot 3 - 1\cdot 0 = 6$. For a $2\times2$ matrix, swap the diagonal, negate the off-diagonal, divide by the determinant:
+$$A^{-1} = \tfrac{1}{6}\begin{pmatrix} 3 & -1 \\ 0 & 2 \end{pmatrix} = \begin{pmatrix} \tfrac12 & -\tfrac16 \\ 0 & \tfrac13 \end{pmatrix}.$$
+Check: row 1 of $A$ times column 1 of $A^{-1}$ is $2\cdot\tfrac12 + 1\cdot 0 = 1$; row 1 times column 2 is $2(-\tfrac16) + \tfrac13 = 0$. Row 2 works the same way, giving $I$.</li>
+<li>(b) $\mathbf{x} = A^{-1}\mathbf{b} = \left(\tfrac52 - 1,\; 2\right)^\top = \mathbf{(1.5,\; 2)^\top}$. Check: $2(1.5) + 2 = 5$ ✓ and $3(2) = 6$ ✓.</li>
+</ul></div>
+
+<div class="q"><div class="head">Q6</div>
+<ul>
+<li>(a) $\det(M - \lambda I) = (-3 - \lambda)(-2 - \lambda) - (1)(2) = \lambda^2 + 5\lambda + 4 = (\lambda + 1)(\lambda + 4)$, so $\lambda = \mathbf{-1}$ and $\lambda = \mathbf{-4}$.</li>
+<li>(b) $\lambda = -1$: $(M + I)\mathbf{v} = \begin{pmatrix} -2 & 1 \\ 2 & -1 \end{pmatrix}\mathbf{v} = \mathbf{0}$ gives $\mathbf{v} = (1, 2)^\top$. $\lambda = -4$: $(M + 4I)\mathbf{v} = \begin{pmatrix} 1 & 1 \\ 2 & 2 \end{pmatrix}\mathbf{v} = \mathbf{0}$ gives $\mathbf{v} = (1, -1)^\top$ (any scalar multiple works). Check: $M(1,2)^\top = (-3 + 2,\; 2 - 4)^\top = (-1, -2)^\top = -1\cdot(1,2)^\top$ ✓.</li>
+</ul>
+Handy check: the eigenvalues sum to the trace ($-5 = (-1) + (-4)$) and multiply to the determinant ($4 = (-1)(-4)$).</div>
+
+<h2>Result and notes</h2>
+<div class="note">Score: ______ / 6 &nbsp; Shaky topics: ______________________</div>

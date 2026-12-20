@@ -1,0 +1,42 @@
+<h1>Sheet 02 · Several variables, approximations, stability</h1>
+
+<h2>Part A · Calculus</h2>
+
+<div class="q"><div class="head">Q1 · Partial derivatives <span class="tag">partial derivatives, gradient</span></div>
+Let $f(x, y) = x^2 y + e^{xy}$.
+<ul>
+<li>(a) Find $\dfrac{\partial f}{\partial x}$ and $\dfrac{\partial f}{\partial y}$.</li>
+<li>(b) Write down the gradient $\nabla f$ at the point $(1, 0)$. In which direction does $f$ increase fastest from there?</li>
+</ul><div class="work" style="--h:40mm"></div></div>
+
+<div class="q"><div class="head">Q2 · Taylor series <span class="tag">second-order Taylor polynomial</span></div>
+Let $g(x) = \sqrt{1 + x}$.
+<ul>
+<li>(a) Find the Taylor polynomial of $g$ about $x = 0$ up to and including the $x^2$ term.</li>
+<li>(b) Use it to approximate $\sqrt{1.1}$ to four decimal places.</li>
+</ul><div class="work" style="--h:40mm"></div></div>
+
+<div class="q"><div class="head">Q3 · Integration techniques <span class="tag">substitution, integration by parts</span></div>
+<ul>
+<li>(a) $\displaystyle\int_0^1 \frac{x}{1 + x^2}\,dx$</li>
+<li>(b) $\displaystyle\int_0^1 x\,e^{-x}\,dx$</li>
+</ul><div class="work" style="--h:42mm"></div></div>
+
+<h2>Part B · Linear algebra</h2>
+
+<div class="q"><div class="head">Q4 · Rank and null space <span class="tag">rank, null space, singular matrices</span></div>
+Let
+$$A = \begin{pmatrix} 1 & 2 & 3 \\ 2 & 4 & 6 \\ 1 & 0 & 1 \end{pmatrix}.$$
+<ul>
+<li>(a) Find the rank of $A$. Is $A$ invertible?</li>
+<li>(b) Find a non-zero vector $\mathbf{v}$ with $A\mathbf{v} = \mathbf{0}$ (a basis for the null space).</li>
+</ul><div class="work" style="--h:45mm"></div></div>
+
+<div class="q"><div class="head">Q5 · Eigenvalues and stability <span class="tag">trace and determinant, sign of eigenvalues</span></div>
+Near a steady state, a two-variable system behaves like $\dfrac{d\mathbf{x}}{dt} = J\mathbf{x}$. The steady state is stable when every eigenvalue of $J$ is negative.
+<ul>
+<li>(a) For $J = \begin{pmatrix} -1 & 2 \\ -1 & -4 \end{pmatrix}$, compute $\operatorname{tr} J$ and $\det J$, use them to find the eigenvalues, and decide whether the steady state is stable.</li>
+<li>(b) Now let $J_k = \begin{pmatrix} -1 & k \\ 1 & -1 \end{pmatrix}$ with $k \ge 0$. Find the eigenvalues in terms of $k$, and the values of $k$ for which the steady state is stable.</li>
+</ul><div class="work" style="--h:50mm"></div></div>
+
+<div class="note">When you finish, tell me you are done and we will go through the answers together.</div>

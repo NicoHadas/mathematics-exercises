@@ -1,0 +1,45 @@
+<h1>Answers 02 · Several variables, approximations, stability</h1>
+
+<h2>Part A · Calculus</h2>
+
+<div class="q"><div class="head">Q1</div>
+A partial derivative treats every other variable as a constant.
+<ul>
+<li>(a) $\dfrac{\partial f}{\partial x} = 2xy + y\,e^{xy}$ (chain rule: the inner function $xy$ has $x$-derivative $y$). $\dfrac{\partial f}{\partial y} = x^2 + x\,e^{xy}$.</li>
+<li>(b) At $(1, 0)$: $\partial f/\partial x = 0 + 0 = 0$ and $\partial f/\partial y = 1 + 1\cdot e^0 = 2$, so $\nabla f(1,0) = \mathbf{(0,\; 2)^\top}$. The gradient points in the direction of steepest increase, here straight along the $+y$ direction (rate of increase $\|\nabla f\| = 2$). Gradient descent would step the opposite way, $-\nabla f$.</li>
+</ul></div>
+
+<div class="q"><div class="head">Q2</div>
+<ul>
+<li>(a) $g(x) = (1+x)^{1/2}$, $g'(x) = \tfrac12(1+x)^{-1/2}$, $g''(x) = -\tfrac14(1+x)^{-3/2}$. At $0$: $g = 1$, $g' = \tfrac12$, $g'' = -\tfrac14$. The Taylor polynomial is $g(0) + g'(0)x + \tfrac{g''(0)}{2!}x^2$:
+$$\sqrt{1+x} \approx 1 + \tfrac12 x - \tfrac18 x^2.$$
+Watch the $2!$: dividing $-\tfrac14$ by $2$ gives $-\tfrac18$.</li>
+<li>(b) $x = 0.1$: $1 + 0.05 - \tfrac{0.01}{8} = 1 + 0.05 - 0.00125 = \mathbf{1.0488}$ (1.04875). The true value is $1.048809\ldots$, so the error is about $6\times10^{-5}$, the size of the next ($x^3$) term, $\tfrac{1}{16}(0.1)^3 \approx 6\times 10^{-5}$.</li>
+</ul></div>
+
+<div class="q"><div class="head">Q3</div>
+<ul>
+<li>(a) Substitute $u = 1 + x^2$, $du = 2x\,dx$, limits $u: 1 \to 2$:
+$$\int_1^2 \frac{1}{2u}\,du = \tfrac12\big[\ln u\big]_1^2 = \mathbf{\tfrac12 \ln 2} \approx 0.3466.$$</li>
+<li>(b) By parts, $\int u\,dv = uv - \int v\,du$ with $u = x$, $dv = e^{-x}dx$, so $du = dx$, $v = -e^{-x}$:
+$$\big[-x e^{-x}\big]_0^1 + \int_0^1 e^{-x}\,dx = -e^{-1} + \big(1 - e^{-1}\big) = \mathbf{1 - \tfrac{2}{e}} \approx 0.2642.$$
+Choose $u$ as the factor that gets simpler when differentiated ($x \to 1$).</li>
+</ul></div>
+
+<h2>Part B · Linear algebra</h2>
+
+<div class="q"><div class="head">Q4</div>
+<ul>
+<li>(a) Row 2 is $2\times$ row 1, so it adds no new information. Rows 1 and 3, $(1,2,3)$ and $(1,0,1)$, are not multiples of each other, so they are independent. <b>Rank $= 2$</b>. A $3\times3$ matrix with rank $< 3$ is singular ($\det A = 0$), so <b>$A$ is not invertible</b>.</li>
+<li>(b) Solve the two independent equations: $x + 2y + 3z = 0$ and $x + z = 0$. The second gives $x = -z$; substitute: $-z + 2y + 3z = 0 \Rightarrow y = -z$. Taking $z = 1$: $\mathbf{v} = \mathbf{(-1,\; -1,\; 1)^\top}$ (or any multiple). Check: $-1 - 2 + 3 = 0$, $-2 - 4 + 6 = 0$, $-1 + 0 + 1 = 0$ ✓. Rank–nullity: $3$ columns $=$ rank $2$ $+$ null-space dimension $1$.</li>
+</ul></div>
+
+<div class="q"><div class="head">Q5</div>
+For a $2\times 2$ matrix the characteristic polynomial is $\lambda^2 - (\operatorname{tr} J)\lambda + \det J = 0$: the eigenvalues add to the trace and multiply to the determinant.
+<ul>
+<li>(a) $\operatorname{tr} J = -1 + (-4) = -5$; $\det J = (-1)(-4) - (2)(-1) = 4 + 2 = 6$. So $\lambda^2 + 5\lambda + 6 = (\lambda + 2)(\lambda + 3) = 0$, giving $\lambda = \mathbf{-2,\; -3}$. Both negative, so <b>stable</b>. (Two numbers with negative sum and positive product must both be negative: you could tell stability from tr and det alone.)</li>
+<li>(b) $\det(J_k - \lambda I) = (-1-\lambda)^2 - k = 0 \Rightarrow (\lambda + 1)^2 = k \Rightarrow \lambda = \mathbf{-1 \pm \sqrt{k}}$. The larger one, $-1 + \sqrt{k}$, decides: it is negative exactly when $\sqrt{k} < 1$. So <b>stable for $0 \le k < 1$</b>. At $k = 1$ one eigenvalue is $0$ (the borderline); for $k > 1$ it is positive and the steady state is unstable. Equivalently via tr/det: $\operatorname{tr} = -2 < 0$ always, $\det = 1 - k$ must be $> 0$.</li>
+</ul></div>
+
+<h2>Result and notes</h2>
+<div class="note">Score: ______ / 5 &nbsp; Shaky topics: ______________________</div>
